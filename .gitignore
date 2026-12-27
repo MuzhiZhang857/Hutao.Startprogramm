@@ -1,0 +1,46 @@
+# ============================================================
+# Hutao.Startprogramm .gitignore
+# ============================================================
+
+# Sensitive user data & credentials (NEVER COMMIT)
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+settings.json
+AccountInsights/
+patch-backups/
+*.pfx
+*.p12
+*.key
+*.pem
+*.snk
+*.secrets*
+
+# Local-only proprietary assets, build outputs & external tools
+local-only/
+decompiled/
+dist/
+build/
+release/
+tools/cecil/
+tools/ilspycmd/
+
+# Binaries & archives
+*.dll
+*.exe
+*.zip
+*.7z
+*.nupkg
+
+# Screenshots, logs & editor/OS clutter
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
